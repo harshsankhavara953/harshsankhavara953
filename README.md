@@ -74,15 +74,25 @@
 
 ---
 
-### 📊 GitHub Stats
+---
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshSankhavara&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HarshSankhavara&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshsankhavara-953&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshsankhavara-953&theme=github-dark&hide_border=true" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshSankhavara&layout=compact&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshsankhavara-953&layout=compact&theme=github_dark&hide_border=true" width="40%" />
+</p>
+
+---
+
+<h2 align="center">📈 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Harshsankhavara-953&color=blueviolet&label=Profile+Views&style=flat-square" />
 </p>
 
 ---
