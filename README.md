@@ -21,7 +21,7 @@
 ### 🚀 About Me
 
 - 🎓 Pursuing **MCA at Dharmsinh Desai University (DDU)**
-- 🧠 Strong foundation in **C, Java, JavaScript, Python, C#**
+- 🧠 Strong foundation in **C, C++, Java, JavaScript, Python, C#**
 - 🌐 Experience with **ASP.NET**, **Django**, **ExpressJS**, **NodeJS**, **MySQL**, **MongoDB**, and **Oracle**
 - 🛠️ Tools I use: **VS Code**, **Jupyter Notebook**, **IntelliJ IDEA**, **Git**
 - 📈 LeetCode badge holder (Top 50 in SQL)
